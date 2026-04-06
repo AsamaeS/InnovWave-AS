@@ -1,0 +1,56 @@
+{
+  "cash": 10000,
+  "invoices": [
+    {
+      "id": "inv_1",
+      "vendor": "Cloud Services Inc.",
+      "amount": 1200,
+      "due_date": "2026-04-15",
+      "status": "pending",
+      "category": "Technology"
+    },
+    {
+      "id": "inv_2",
+      "vendor": "Office Space Ltd",
+      "amount": 2500,
+      "due_date": "2026-04-10",
+      "status": "pending",
+      "category": "Rent"
+    },
+    {
+      "id": "inv_3",
+      "vendor": "Marketing Pros",
+      "amount": 800,
+      "due_date": "2026-04-20",
+      "status": "paid",
+      "category": "Marketing"
+    },
+    {
+      "id": "inv_4",
+      "vendor": "Legal Partners",
+      "amount": 1500,
+      "due_date": "2026-04-05",
+      "status": "pending",
+      "category": "Legal"
+    },
+    {
+      "id": "inv_5",
+      "vendor": "Utility Corp",
+      "amount": 300,
+      "due_date": "2026-04-12",
+      "status": "pending",
+      "category": "Utilities"
+    }
+  ],
+  "forecast": [
+    { "month": "Apr", "inflow": 15000, "outflow": 12000 },
+    { "month": "May", "inflow": 18000, "outflow": 13000 },
+    { "month": "Jun", "inflow": 16000, "outflow": 14000 },
+    { "month": "Jul", "inflow": 20000, "outflow": 15000 },
+    { "month": "Aug", "inflow": 22000, "outflow": 16000 },
+    { "month": "Sep", "inflow": 25000, "outflow": 17000 }
+  ],
+  "inflows": 15000,
+  "outflows": 12000,
+  "restock_forecast": 2000
+}

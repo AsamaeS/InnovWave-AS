@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --primary: 217 76% 45%; /* Airtable Blue #1b61c9 */
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222 47% 11%;
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 210 40% 98%;
+    --ring: 217 76% 45%;
+    --radius: 12px;
+
+    /* Runwave colors */
+    --cc-c1: #181d26;
+    --cc-c2: rgba(24,29,38,0.7);
+    --cc-c3: rgba(24,29,38,0.5);
+    --cc-c4: rgba(24,29,38,0.3);
+    --cc-c5: rgba(24,29,38,0.2);
+    --cc-c6: rgba(24,29,38,0.1);
+    --cc-bd: rgba(24,29,38,0.08);
+    --cc-dot: #1b61c9;
+    --cc-btn-bd: rgba(24,29,38,0.12);
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 217 33% 17%;
+    --accent-foreground: 210 40% 98%;
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 40% 98%;
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222 47% 11%;
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+    --ring: 217 33% 17%;
+
+    /* Runwave colors dark */
+    --cc-c1: #ffffff;
+    --cc-c2: rgba(255,255,255,0.7);
+    --cc-c3: rgba(255,255,255,0.5);
+    --cc-c4: rgba(255,255,255,0.3);
+    --cc-c5: rgba(255,255,255,0.2);
+    --cc-c6: rgba(255,255,255,0.1);
+    --cc-bd: rgba(255,255,255,0.08);
+    --cc-dot: #60a5fa;
+    --cc-btn-bd: rgba(255,255,255,0.12);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+
+  .mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  }
+
+  .cash-card-grain {
+    background-color: var(--background);
+    background-image: radial-gradient(at 0% 0%, rgba(27,97,201,0.03) 0, transparent 50%),
+                      radial-gradient(at 50% 0%, rgba(27,97,201,0.02) 0, transparent 50%);
+    border: 1px solid var(--cc-bd);
+  }
+}
